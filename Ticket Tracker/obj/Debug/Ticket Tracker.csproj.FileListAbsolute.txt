@@ -1,0 +1,7 @@
+C:\Users\joshu\Desktop\Github Projects\Ticket Tracker\obj\Debug\Ticket Tracker.csproj.AssemblyReference.cache
+C:\Users\joshu\Desktop\Github Projects\Ticket Tracker\obj\Debug\Ticket Tracker.csproj.CoreCompileInputs.cache
+C:\Users\joshu\Desktop\Github Projects\Ticket Tracker\bin\Debug\Ticket Tracker.exe.config
+C:\Users\joshu\Desktop\Github Projects\Ticket Tracker\bin\Debug\Ticket Tracker.exe
+C:\Users\joshu\Desktop\Github Projects\Ticket Tracker\bin\Debug\Ticket Tracker.pdb
+C:\Users\joshu\Desktop\Github Projects\Ticket Tracker\obj\Debug\Ticket Tracker.exe
+C:\Users\joshu\Desktop\Github Projects\Ticket Tracker\obj\Debug\Ticket Tracker.pdb
